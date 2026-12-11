@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Environment & secrets
+backend/.env
+.env
+.env.local
+
+# Local runtime data
+backend/aipath.db
+backend/uploads/
+
+# Node / Frontend build
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
